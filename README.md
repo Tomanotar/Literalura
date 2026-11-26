@@ -27,7 +27,8 @@ El menú interactivo permite al usuario:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/TuUsuario/literalura.git](https://github.com/TuUsuario/literalura.git)
+   git clone https://github.com/Tomanotar/Literalura.git
+   ```
 
 2. Configurar la base de datos:
 
